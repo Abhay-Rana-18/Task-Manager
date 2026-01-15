@@ -156,7 +156,7 @@ npm install
 **Backend** (`backend/.env`):
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/taskmanager
+MONGODB_URI=mongodb+srv://abhay18:lvxpPiCuRe0n2wEF@atlascluster.vmitatq.mongodb.net/raw?retryWrites=true&w=majority
 ```
 
 **Frontend** (`frontend/.env`):
